@@ -1,0 +1,4 @@
+alert_id,timestamp,prediction_label,confidence_score,attack_type,severity_level,shap_features,model_used
+ALT_001,2026-01-19 15:59:12,Attack,0.92,DoS,High,src_bytes;dst_bytes;dur,Ensemble_RF_LSTM_IF
+ALT_002,2026-01-19 16:01:45,Normal,0.15,Normal,Low,srv_count;dst_host_count,Ensemble_RF_LSTM_IF
+ALT_003,2026-01-19 16:05:30,Attack,0.68,Probe,Medium,src_pkts;dst_pkts;rate,Ensemble_RF_LSTM_IF
